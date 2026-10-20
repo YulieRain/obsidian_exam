@@ -5,3 +5,4 @@
 3. LateX Suite Rev：数学公式
 4. simple mind map：思维导图
 5. PKMer：插件市场
+6. SVG Viewer: SVG 图像编辑
