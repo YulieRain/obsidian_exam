@@ -1,7 +1,6 @@
 ---
 type: moc
 ---
-
 # MOC-总览
 
 > 本库按 PARA 组织：有截止日期的进 Projects，长期学科进 Areas，可复用资料进 Resources，考完的进 Archives。原子笔记不搬家，全部通过下面的 MOC 索引。
